@@ -6,3 +6,4 @@
 - [Encryption Method Changes for SPNEGO](https://radar.apple.com/support/articles/6435c6aedd961e003a08042a/encryption-method-changes-for-spnego)
 - [Radar API Version 2.2 to 2.3 Contract Changes](https://radar.apple.com/support/articles/637682d7677bc9004548b960/radar-api-version-22-to-23-contract-changes)
 - [Inactive Problems in Radar](https://radar.apple.com/support/articles/6410ae41160a6a003a2c7b00/inactive-problems-in-radar)
+- [Migrate Users from the Deprecated Component APIs](https://radar.apple.com/support/articles/654d71e3daf4fc003a0048d9/migrate-users-from-the-deprecated-component-apis#supported-application-versions)

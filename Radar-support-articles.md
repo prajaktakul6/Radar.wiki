@@ -7,3 +7,6 @@
 - [Radar API Version 2.2 to 2.3 Contract Changes](https://radar.apple.com/support/articles/637682d7677bc9004548b960/radar-api-version-22-to-23-contract-changes)
 - [Inactive Problems in Radar](https://radar.apple.com/support/articles/6410ae41160a6a003a2c7b00/inactive-problems-in-radar)
 - [Migrate Users from the Deprecated Component APIs](https://radar.apple.com/support/articles/654d71e3daf4fc003a0048d9/migrate-users-from-the-deprecated-component-apis#supported-application-versions)
+- [How to Create a Resource](https://radar.apple.com/support/articles/66a41c30930f95003a9d2453/how-to-create-a-resource)
+- [How to Create a Resource Definition](https://radar.apple.com/support/articles/66a42083930f95003a9d296b/how-to-create-a-resource-definition)
+- [How to Create a Scheduled Resource and Scheduled Resource Definition](https://radar.apple.com/support/articles/66a424d91cd106003a3a2efc/how-to-create-a-scheduled-resource-and-scheduled-resource-definition)

@@ -10,3 +10,5 @@
 - [How to Create a Resource](https://radar.apple.com/support/articles/66a41c30930f95003a9d2453/how-to-create-a-resource)
 - [How to Create a Resource Definition](https://radar.apple.com/support/articles/66a42083930f95003a9d296b/how-to-create-a-resource-definition)
 - [How to Create a Scheduled Resource and Scheduled Resource Definition](https://radar.apple.com/support/articles/66a424d91cd106003a3a2efc/how-to-create-a-scheduled-resource-and-scheduled-resource-definition)
+- [How to Replace SPNEGO with OIDC](https://radar.apple.com/support/articles/66df12c12a0b56003aaaec9b/how-to-replace-spnego-with-oidc)
+- [How to — Create a Dashboard](https://radar.apple.com/support/articles/66883c301cd106003a1b9c45/how-to--create-a-dashboard)
